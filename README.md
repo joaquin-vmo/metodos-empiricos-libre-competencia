@@ -8,13 +8,13 @@ Datos y códigos del libro *Métodos Empíricos en Libre Competencia*, de André
 |---|---|---|
 | 2. Estimación de demanda: productos homogéneos | [Lluvia y demanda por viajes en plataformas de *ride-sourcing*](cap02_demanda_homogeneos/lluvia_ride_sourcing) | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/joaquin-vmo/metodos-empiricos-libre-competencia/blob/main/cap02_demanda_homogeneos/lluvia_ride_sourcing/lluvia_ride_sourcing.ipynb) |
 
-Los notebooks muestran los resultados: conviene intentar el ejercicio del libro antes de abrirlos.
+Los notebooks incluyen los resultados, así que conviene intentar el ejercicio del libro antes de abrirlos.
 
 ## Cómo usarlo
 
-**En el navegador:** haga clic en *Abrir en Colab* y luego en *Entorno de ejecución → Ejecutar todas*. No hay que instalar nada ni descargar los datos a mano.
+Para trabajar en el navegador, haga clic en *Abrir en Colab* y luego en *Entorno de ejecución → Ejecutar todas*. El notebook instala lo que falta y descarga los datos.
 
-**En su computador** (probado con Python 3.15):
+Para trabajar en su computador (lo probamos con Python 3.15):
 
 ```bash
 git clone https://github.com/joaquin-vmo/metodos-empiricos-libre-competencia.git
@@ -26,7 +26,7 @@ python3 -m venv .venv
 
 ## Organización
 
-Hay una carpeta por capítulo y, dentro de ella, una por ejercicio:
+Cada capítulo tiene su carpeta, con una subcarpeta por ejercicio:
 
 ```
 capXX_tema/
@@ -38,8 +38,8 @@ capXX_tema/
         └── procesados/      base lista para estimar
 ```
 
-Los archivos de más de 100 MB están en [Releases](https://github.com/joaquin-vmo/metodos-empiricos-libre-competencia/releases); los notebooks los descargan solos.
+GitHub no acepta archivos de más de 100 MB en el repositorio, por lo que esos están en [Releases](https://github.com/joaquin-vmo/metodos-empiricos-libre-competencia/releases). Los notebooks los descargan desde ahí.
 
 ## Licencia
 
-El código tiene licencia [MIT](LICENSE). Los datos no están cubiertos por ella: pertenecen a sus fuentes, indicadas en cada ejercicio, y se rigen por las condiciones de estas.
+El código tiene licencia [MIT](LICENSE). Esa licencia no cubre los datos, que pertenecen a las fuentes indicadas en cada ejercicio y se rigen por sus condiciones.
