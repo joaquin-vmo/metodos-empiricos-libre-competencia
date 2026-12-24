@@ -8,7 +8,7 @@ Usamos los viajes de Uber en Nueva York de abril de 2024 para estimar por MCO la
 
 | Archivo | Contenido | Fuente |
 |---|---|---|
-| [`fhvhv_tripdata_2024-04.parquet`](https://github.com/joaquin-vmo/metodos-empiricos-libre-competencia/releases/tag/datos-cap02) (476 MB, en Releases) | Viajes individuales, abril de 2024 | [NYC Taxi and Limousine Commission](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page), *High Volume For-Hire Vehicle Trip Records* |
+| [`fhvhv_tripdata_2024-04.parquet`](https://drive.google.com/file/d/1P1AOz_kg-26VcWCH-rqBVm13K_Nd7Hz0/view) (476 MB, en Google Drive) | Viajes individuales, abril de 2024 | [NYC Taxi and Limousine Commission](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page), *High Volume For-Hire Vehicle Trip Records* |
 | [`datos/raw/open-meteo-40.74N74.04W73m.csv`](datos/raw/open-meteo-40.74N74.04W73m.csv) | Precipitación y temperatura por hora, en UTC | [Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) |
 | [`datos/procesados/viajes_hora.csv`](datos/procesados/viajes_hora.csv) | Base por hora (720 filas), lista para estimar | Elaboración propia |
 

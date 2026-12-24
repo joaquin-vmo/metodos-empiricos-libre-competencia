@@ -38,7 +38,7 @@ capXX_tema/
         └── procesados/      base lista para estimar
 ```
 
-GitHub no acepta archivos de más de 100 MB en el repositorio, por lo que esos están en [Releases](https://github.com/joaquin-vmo/metodos-empiricos-libre-competencia/releases). Los notebooks los descargan desde ahí.
+Los datos originales están en una [carpeta pública de Google Drive](https://drive.google.com/drive/folders/1jpzleRZwjwoQN8xHHAcmOckYlFgiVcoF), porque GitHub no acepta archivos de más de 100 MB. Los notebooks los descargan desde ahí.
 
 ## Licencia
 
