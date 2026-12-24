@@ -1,2 +1,45 @@
-# metodos-empiricos-libre-competencia
-Datos y códigos del libro de Métodos Empíricos en Libre Competencia
+# Métodos Empíricos en Libre Competencia
+
+Datos y códigos del libro *Métodos Empíricos en Libre Competencia*, de Andrés Gómez-Lobo y Joaquín Martínez (Facultad de Economía y Negocios, Universidad de Chile).
+
+## Ejercicios
+
+| Capítulo | Ejercicio | Abrir |
+|---|---|---|
+| 2. Estimación de demanda: productos homogéneos | [Lluvia y demanda por viajes en plataformas de *ride-sourcing*](cap02_demanda_homogeneos/lluvia_ride_sourcing) | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/joaquin-vmo/metodos-empiricos-libre-competencia/blob/main/cap02_demanda_homogeneos/lluvia_ride_sourcing/lluvia_ride_sourcing.ipynb) |
+
+Los notebooks muestran los resultados: conviene intentar el ejercicio del libro antes de abrirlos.
+
+## Cómo usarlo
+
+**En el navegador:** haga clic en *Abrir en Colab* y luego en *Entorno de ejecución → Ejecutar todas*. No hay que instalar nada ni descargar los datos a mano.
+
+**En su computador** (probado con Python 3.15):
+
+```bash
+git clone https://github.com/joaquin-vmo/metodos-empiricos-libre-competencia.git
+cd metodos-empiricos-libre-competencia
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt jupyterlab
+.venv/bin/jupyter lab
+```
+
+## Organización
+
+Hay una carpeta por capítulo y, dentro de ella, una por ejercicio:
+
+```
+capXX_tema/
+└── ejercicio/
+    ├── README.md            qué hace, fuentes y variables
+    ├── ejercicio.ipynb      código, explicación y resultados
+    └── datos/
+        ├── raw/             archivos originales, sin modificar
+        └── procesados/      base lista para estimar
+```
+
+Los archivos de más de 100 MB están en [Releases](https://github.com/joaquin-vmo/metodos-empiricos-libre-competencia/releases); los notebooks los descargan solos.
+
+## Licencia
+
+El código tiene licencia [MIT](LICENSE). Los datos no están cubiertos por ella: pertenecen a sus fuentes, indicadas en cada ejercicio, y se rigen por las condiciones de estas.
